@@ -1,0 +1,39 @@
+.data
+msg1: .asciiz "holla, je m'appelle Yassin Berchaoua."      # Ton nom ici
+msg2: .asciiz "Voici la ligne suivante."           
+msg3: .asciiz "Student ID : 39419403"                 # Exemple, optionnel
+msg4: .asciiz "Lab1."
+
+    .text
+    .globl main
+
+main:
+
+    # Afficher msg1
+    li $v0, 4
+    la $a0, msg1
+    syscall
+
+    # Afficher msg2
+    li $v0, 4
+    la $a0, msg2
+    syscall
+
+    # Afficher msg3
+    li $v0, 4
+    la $a0, msg3
+    syscall
+
+    # Afficher msg4
+    li $v0, 4
+    la $a0, msg4
+    syscall
+
+    # Afficher msg5
+    li $v0, 4
+    la $a0, msg5
+    syscall
+
+    # Quitter
+    li $v0, 10
+    syscall
